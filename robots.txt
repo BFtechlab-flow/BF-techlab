@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bftechlab.com/sitemap.xml
